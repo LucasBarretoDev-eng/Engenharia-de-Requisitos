@@ -136,7 +136,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ## 🔗 Repositórios Relacionados
 
-- [PK Estética Automotiva](https://github.com/joaopedroduarteborges/pk-estetica-automotiva)
+- [Estética Automotiva Marques](https://github.com/LucasOlvrAndrade/estetica-marques)
 - [Engenharia de Requisitos 2026.2](https://github.com/joaopedroduarteborges/Engenharia_De_Requisitos_2026_2)
 
 ## Alunos Responsáveis
