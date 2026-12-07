@@ -55,9 +55,9 @@ A navegação ocorre via roteamento próprio por hash (`#/pagina`) sem dependên
 
 ### Alunos Responsaveis
 Lucas Oliveira de Andrade <br>
-Lucas Martins Barreto 
-Henrique Mota Monteiro
-Yuri Marques
-João Pedro Duarte Borges
-Sara Rebeca Rosario Soares  
+Lucas Martins Barreto <br>
+Henrique Mota Monteiro <br>
+Yuri Marques <br>
+João Pedro Duarte Borges <br>
+Sara Rebeca Rosario Soares 
 
