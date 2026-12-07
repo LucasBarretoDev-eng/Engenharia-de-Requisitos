@@ -1,6 +1,6 @@
 # Engenharia de Requisitos — Projeto Final
 
-Repositório da disciplina **Engenharia de Requisitos**, com os materiais das atividades e os artefatos disponíveis do Projeto Final: **PK Estética Automotiva**, uma plataforma digital para descoberta, agendamento e acompanhamento de serviços de estética automotiva.
+Repositório da disciplina **Engenharia de Requisitos**, com os materiais das atividades e os artefatos disponíveis do Projeto Final: ** Estética Marques**, uma plataforma digital para descoberta, agendamento e acompanhamento de serviços de estética automotiva.
 
 ## Acesso rápido aos artefatos do Projeto Final
 
