@@ -52,23 +52,3 @@ A navegação ocorre via roteamento próprio por hash (`#/pagina`) sem dependên
 | `#/painel` | **Painel** | Dashboard gerencial com NPS × meta, taxa de recorrência, ticket médio, ranking de serviços e gerador de dados de demonstração. |
 
 ---
-
-## 🚀 Como Executar Localmente
-
-### Pré-requisitos
-* **Node.js** (v18 ou superior) e **npm**
-
-### Passo a passo
-
-```bash
-# 1. Clone o repositório
-git clone [https://github.com/LucasOlvrAndrade/estetica-marques.git](https://github.com/LucasOlvrAndrade/estetica-marques.git)
-
-# 2. Acesse a pasta do projeto
-cd estetica-marques
-
-# 3. Instale as dependências
-npm install
-
-# 4. Inicie o servidor de desenvolvimento
-npm run dev
