@@ -12,7 +12,7 @@ Repositório da disciplina **Engenharia de Requisitos**, com os materiais das at
 | Backlog, histórias e critérios de aceitação | [ProjetoFinal.md — Backlog Priorizado](https://github.com/LucasBarretoDev-eng/Engenharia-de-Requisitos/blob/main/Unidade%205/ProjetoFinal.md#-backlog-priorizado) | Histórias priorizadas com MoSCoW e critérios de aceitação. |
 | Requisitos não funcionais e critérios transversais | [ProjetoFinal.md — Critérios e requisitos](https://github.com/LucasBarretoDev-eng/Engenharia-de-Requisitos/blob/main/Unidade%205/ProjetoFinal.md#-crit%C3%A9rios-transversais-de-aceita%C3%A7%C3%A3o) | Inclui critérios transversais e requisitos não funcionais. |
 | Sistema / entrega relacionada | [SISTEMA DE GESTÃO PARA ESTÉTICA AUTOMOTIVA.pdf](https://github.com/LucasBarretoDev-eng/Engenharia-de-Requisitos/blob/main/Unidade%205/SISTEMA%20DE%20GEST%C3%83O%20PARA%20EST%C3%89TICA%20AUTOMOTIVA.pdf) | Documento em PDF disponível na Unidade 5. |
-| Repositório da aplicação | [Estética Marques](https://estetica.lucas-andrade.dev) | Código e aplicação do projeto. |
+| Repositório da aplicação | [Estética Marques](https://github.com/LucasOlvrAndrade/estetica-marques) | Código e aplicação do projeto. |
 
 ## Artefatos a completar ou localizar
 
