@@ -54,7 +54,7 @@ A navegação ocorre via roteamento próprio por hash (`#/pagina`) sem dependên
 ---
 
 ### Alunos Responsaveis
-Lucas Oliveira de Andrade
+Lucas Oliveira de Andrade <br>
 Lucas Martins Barreto 
 Henrique Mota Monteiro
 Yuri Marques
