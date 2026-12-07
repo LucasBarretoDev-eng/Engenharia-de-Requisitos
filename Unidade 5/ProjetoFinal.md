@@ -52,3 +52,12 @@ A navegação ocorre via roteamento próprio por hash (`#/pagina`) sem dependên
 | `#/painel` | **Painel** | Dashboard gerencial com NPS × meta, taxa de recorrência, ticket médio, ranking de serviços e gerador de dados de demonstração. |
 
 ---
+
+### Alunos Responsaveis
+Lucas Oliveira de Andrade
+Lucas Martins Barreto 
+Henrique Mota Monteiro
+Yuri Marques
+João Pedro Duarte Borges
+Sara Rebeca Rosario Soares  
+
